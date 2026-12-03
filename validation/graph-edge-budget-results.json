@@ -1,0 +1,9 @@
+{
+  "source": "lean/SqDHGraphEdgeBudget.lean",
+  "source_sha256": "466a67f0b0ce3e8399b8ad0219474f5a3de6589c4d693f6a1662a107a52c024b",
+  "lean": "Lean (version 4.37.0-rc1, arm64-apple-darwin24.6.0, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)",
+  "mathlib_revision": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
+  "exit": 0,
+  "output": "'SqDH.GraphEdgeBudget.half_edges_are_pivots' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SqDH.GraphEdgeBudget.exists_pivot_subset' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "scope": "Finite edge-ID count from cut and forest budgets."
+}
