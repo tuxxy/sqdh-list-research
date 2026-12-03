@@ -18,12 +18,15 @@ import tempfile
 def main():
     base = Path(__file__).resolve().parent
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("modules", nargs="*", default=["ECDLog.VerifyParsimony"])
+    parser.add_argument(
+        "modules", nargs="*", default=["ECDLog.VerifyParsimony", "ECDLog.Master.SqDHSeedBridge"]
+    )
     parser.add_argument("--project", type=Path, default=base.parent / "semaev-last-fall-lean")
     parser.add_argument("--build", type=Path, default=Path(tempfile.gettempdir()) / "sqdh-bochum-build")
     parser.add_argument("--lean", default="/Users/tux/.elan/toolchains/leanprover--lean4---v4.37.0-rc1/bin/lean")
     args = parser.parse_args()
-    source_root = base / "upstream/bochum-port"
+    upstream_root = base / "upstream/bochum-port"
+    local_root = base / "lean"
     build = args.build.resolve()
     build.mkdir(parents=True, exist_ok=True)
     cache_path = build / "checks.json"
@@ -40,12 +43,21 @@ def main():
     env["LEAN_PATH"] = os.pathsep.join(map(str, libraries))
     checked = {}
 
+    def source_for(module):
+        relative = module.replace(".", "/") + ".lean"
+        if module.startswith("ECDLog."):
+            return upstream_root, upstream_root / relative
+        return local_root, local_root / relative
+
     def check(module):
         if module in checked:
             return checked[module]
-        path = source_root / (module.replace(".", "/") + ".lean")
+        source_root, path = source_for(module)
         data = path.read_bytes()
-        deps = re.findall(r"^import (ECDLog[.\w]+)", data.decode(), re.M)
+        deps = [
+            dep for dep in re.findall(r"^import\s+([.\w]+)", data.decode(), re.M)
+            if dep.startswith("ECDLog.") or source_for(dep)[1].is_file()
+        ]
         dep_keys = [check(dep) for dep in deps]
         key = hashlib.sha256(data + json.dumps([version, mathlib_rev, dep_keys]).encode()).hexdigest()
         output = build / (module.replace(".", "/") + ".olean")
@@ -56,8 +68,8 @@ def main():
             return key
         output.parent.mkdir(parents=True, exist_ok=True)
         print("Checking " + module, flush=True)
-        result = subprocess.run([args.lean, "--root=" + str(source_root), "-M8192",
-                                 "-DautoImplicit=false", "-DrelaxedAutoImplicit=false",
+        options = ["-DautoImplicit=false", "-DrelaxedAutoImplicit=false"] if source_root == upstream_root else []
+        result = subprocess.run([args.lean, "--root=" + str(source_root), "-M8192", *options,
                                  "-o", str(output), str(path)], cwd=source_root,
                                 env=env, text=True, capture_output=True, timeout=300)
         record = {"key": key, "source_sha256": hashlib.sha256(data).hexdigest(),

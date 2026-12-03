@@ -1,0 +1,9 @@
+{
+  "source": "lean/SqDHTwoFifthsThresholds.lean",
+  "source_sha256": "27d8b5de604833f61ae858206a0028502d975a05d1b9dde70f2f7c14bf2b0037",
+  "lean": "Lean (version 4.37.0-rc1, arm64-apple-darwin24.6.0, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)",
+  "mathlib_revision": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
+  "exit": 0,
+  "output": "'SqDH.TwoFifthsThresholds.mean_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SqDH.TwoFifthsThresholds.threshold_le_modulus' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SqDH.TwoFifthsThresholds.load_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SqDH.TwoFifthsThresholds.nominal_row_budgets' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SqDH.TwoFifthsThresholds.eventual_hash_budgets' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SqDH.TwoFifthsThresholds.rounded_cap_le' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SqDH.TwoFifthsThresholds.rounded_restart_work_le' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "scope": "Integer thresholds, cap inflation, and the conditional rounded restart exponent."
+}

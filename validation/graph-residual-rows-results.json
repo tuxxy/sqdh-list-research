@@ -1,0 +1,9 @@
+{
+  "source": "lean/SqDHGraphResidualRows.lean",
+  "source_sha256": "33938919476aed88f21a577d979423aad68c861bb9778994d63b1c3919f3a4eb",
+  "lean": "Lean (version 4.37.0-rc1, arm64-apple-darwin24.6.0, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)",
+  "mathlib_revision": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
+  "exit": 0,
+  "output": "'SqDH.GraphResidualRows.small_row_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SqDH.GraphResidualRows.reduce_from_walks' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "scope": "Residual arity-three row support and transformation of both labels."
+}

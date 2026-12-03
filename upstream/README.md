@@ -45,6 +45,10 @@ The substantive changes are:
   proves the affine factor-base mean and variance from the exact upstream
   single and pair counts, and lifts the variance to the actual product
   seed with slot-dependent thresholds.
+- [Master/SqDHSeedBridge.lean](bochum-port/ECDLog/Master/SqDHSeedBridge.lean)
+  instantiates the finite good seed bound with these affine moments. It
+  also identifies the weighted curve readout's count with the witness
+  count used in the seed experiment.
 - [VerifyParsimony.lean](bochum-port/ECDLog/VerifyParsimony.lean) prints the
   axioms of the principal new interface theorems. Only `propext`,
   `Classical.choice` and `Quot.sound` occur.
@@ -61,7 +65,9 @@ Run `python3 check_upstream.py` from the directory above this one. The script
 uses the sibling cached Mathlib project, builds dependency modules in the
 system temporary directory, and caches successful checks by source and
 dependency hashes. It performs proof compilation only. Paths can be
-overridden with `--project`, `--lean` and `--build`.
+overridden with `--project`, `--lean` and `--build`. The two default targets
+check the original 25-module closure and the seed bridge with its local
+proof dependencies.
 
 This closes the unique-extension and Boolean-count interfaces needed by
 [bounded-fiber extraction](../notes/bounded-fiber-extraction.md), and the

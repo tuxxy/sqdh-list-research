@@ -1,0 +1,9 @@
+{
+  "source": "lean/SqDHForestPartition.lean",
+  "source_sha256": "55f04950811436e2a2dbfbf4ac80f880cdaa8177e82559feeb68317afdf25297",
+  "lean": "Lean (version 4.37.0-rc1, arm64-apple-darwin24.6.0, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)",
+  "mathlib_revision": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
+  "exit": 0,
+  "output": "'SqDH.ForestPartition.forest_card_le_covered' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SqDH.ForestPartition.exists_trace_forest' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SqDH.ForestPartition.exists_short_pivots' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "scope": "Global forest budget, bounded walks, and selection of disjoint pivots."
+}

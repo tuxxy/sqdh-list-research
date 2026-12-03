@@ -1,0 +1,9 @@
+{
+  "source": "lean/SqDHGraphBatch.lean",
+  "source_sha256": "b1c1902364666d29402451ccfa2086e87f347298ff0e30172667f17914f87f32",
+  "lean": "Lean (version 4.37.0-rc1, arm64-apple-darwin24.6.0, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)",
+  "mathlib_revision": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
+  "exit": 0,
+  "output": "'SqDH.GraphBatch.exists_batch_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "scope": "Observed graph to cancellation matrix with a total support bound."
+}

@@ -1,0 +1,9 @@
+{
+  "source": "lean/SqDHGramRange.lean",
+  "source_sha256": "a448013004cb8ab5e0f3f4df1b1e9ee37f012768eab9a5934e316b81389219b4",
+  "lean": "Lean (version 4.37.0-rc1, arm64-apple-darwin24.6.0, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)",
+  "mathlib_revision": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
+  "exit": 0,
+  "output": "'SqDH.GramRange.range_eq_of_rank_minor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SqDH.GramRange.exists_rank_rows' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SqDH.GramRange.range_failure_fraction_le' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "scope": "Arbitrary-rank diagonal preconditioning failure probability."
+}

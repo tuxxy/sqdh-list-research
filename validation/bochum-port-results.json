@@ -282,5 +282,102 @@
     ],
     "exit": 0,
     "output": "'ECDLog.Master.factorBaseLang_hasCompactParsimoniousEncoding' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ECDLog.Master.factorBaseLang_hasParsimoniousEncoding_factorBase' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'ECDLog.Master.decompLang_hasParsimoniousEncoding' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ECDLog.Master.decompLang_hasParsimoniousMultigraphEncoding' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ECDLog.Master.tupleBits_injective' depends on axioms: [Quot.sound]\n'ECDLog.Master.decompLang_ncard' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ECDLog.Master.parsimoniousDecomp_contract' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ECDLog.EC.BoundedDecomposition.pointWord_injective' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ECDLog.EC.BoundedDecomposition.groupOpLang_pointWord_hasParsimoniousEncoding' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'ECDLog.EC.BoundedDecomposition.decompLang_hasParsimoniousMultigraphEncoding' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'ECDLog.BTN.exists_incident_of_multigraph' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ECDLog.BTN.weightedEntry_congr' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ECDLog.BTN.weighted_vertex_product' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ECDLog.BTN.weighted_contract_eq_words' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ECDLog.BTN.weighted_contract_fst' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ECDLog.BTN.weighted_contract_snd' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ECDLog.BTN.modularReadout_count' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ECDLog.BTN.modularReadout_singleton' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ECDLog.BTN.modularReadout_decode_mem' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ECDLog.Master.slotDecompLang_ncard' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ECDLog.Master.parsimoniousSlotDecomp_contract' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ECDLog.Master.slotDecompLang_hasParsimoniousMultigraphEncoding' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'ECDLog.EC.BoundedDecomposition.slotDecompLang_hasParsimoniousMultigraphEncoding' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'ECDLog.EC.SlotSingletonReadout.numberedNetwork_graph' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ECDLog.EC.SlotSingletonReadout.readout_count' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ECDLog.EC.SlotSingletonReadout.singleton_readout_spec' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ECDLog.EC.SingletonReadout.singleton_readout_spec' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ECDLog.Master.SparseHashMoments.sum_centered_size_sq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ECDLog.Master.SparseHashMoments.affine_factorBase_mean' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ECDLog.Master.SparseHashMoments.affine_factorBase_variance' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ECDLog.Master.SparseHashMoments.slot_factorBase_variance' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ECDLog.Master.SparseHashMoments.sum_slot_factorBase_variance_le' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+  },
+  "SqDHSparseSeedBounds": {
+    "key": "1bb208b7c5f0563a6406887cc66cf8f7cc8c00750ef30d024519c484af0b37f6",
+    "source_sha256": "f9ebfcbb069b9975c8deec093c7755d9fb5c3b59e6249dfcf28768dc91b53cbf",
+    "lean": "Lean (version 4.37.0-rc1, arm64-apple-darwin24.6.0, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)",
+    "mathlib_revision": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
+    "dependencies": [],
+    "exit": 0,
+    "output": "'SqDH.SparseSeedBounds.good_seed_count' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SqDH.SparseSeedBounds.singleton_yield' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SqDH.SparseSeedBounds.balanced_sizes_product_and_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SqDHAsymmetricSeedBounds": {
+    "key": "4e668b6876299643770cfafdd4f020f164c7b0c1641c5a264d583d00a9632d0e",
+    "source_sha256": "861e709209b38d365b8bd1415d4c4f6aad304151b705784c862765eade069bc3",
+    "lean": "Lean (version 4.37.0-rc1, arm64-apple-darwin24.6.0, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)",
+    "mathlib_revision": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
+    "dependencies": [
+      "SqDHSparseSeedBounds"
+    ],
+    "exit": 0,
+    "output": "'SqDH.AsymmetricSeedBounds.unequal_size_bad_count' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SqDH.AsymmetricSeedBounds.good_seed_count' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SqDHSparseTuplePairs": {
+    "key": "e97a1f68af104e2b8ee49c54f2354f44d60cddc1b0a29b90e491e0d1e914852c",
+    "source_sha256": "60d3b1b90dc59a67bc2ccbfafd9ce2ada598e1b75e306b0b03be2eced2f65597",
+    "lean": "Lean (version 4.37.0-rc1, arm64-apple-darwin24.6.0, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)",
+    "mathlib_revision": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
+    "dependencies": [],
+    "exit": 0,
+    "output": "'SqDH.SparseTuplePairs.freeCoordinates_injective' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SqDH.SparseTuplePairs.agreeingPairs_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SqDH.SparseTuplePairs.no_single_difference' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SqDH.SparseTuplePairs.differingPairs_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SqDH.SparseTuplePairs.differingPairs_card_eq_zero_of_card_one' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+  },
+  "SqDHCollisionClasses": {
+    "key": "26a70d1b0d3a05042f0b9645157cb31d92978e11fd5d59c9d46d90661cee9e6d",
+    "source_sha256": "4b640d02b6ee12c3e11be266e62ad5f2456ba946c6852c584dde29c65c18ad0a",
+    "lean": "Lean (version 4.37.0-rc1, arm64-apple-darwin24.6.0, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)",
+    "mathlib_revision": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
+    "dependencies": [
+      "SqDHSparseTuplePairs"
+    ],
+    "exit": 0,
+    "output": "'SqDH.CollisionClasses.collisionClassEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SqDH.CollisionClasses.surviving_pairs_card' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SqDHIndependentSlots": {
+    "key": "e32c9abbaa39992888161190856880324615f581e9430d9f54e08c0e03f332b1",
+    "source_sha256": "dd4a35340c61da29561a4cf12ed1a6d16f499fb579f94f7b4e4efa593c1451d2",
+    "lean": "Lean (version 4.37.0-rc1, arm64-apple-darwin24.6.0, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)",
+    "mathlib_revision": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
+    "dependencies": [],
+    "exit": 0,
+    "output": "'SqDH.IndependentSlots.product_hit_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SqDH.IndependentSlots.pair_survival_le' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SqDHCollisionLedger": {
+    "key": "994d8f5233f1e9a54b86d7e0941c5954e64c2c0a6d43ee09a385eecf17ba41e9",
+    "source_sha256": "3078dc7a4848ac7b1e87a50eaf47d1674fb1b2eb9f456f9059090ebe31f34e08",
+    "lean": "Lean (version 4.37.0-rc1, arm64-apple-darwin24.6.0, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)",
+    "mathlib_revision": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
+    "dependencies": [
+      "SqDHCollisionClasses",
+      "SqDHIndependentSlots"
+    ],
+    "exit": 0,
+    "output": "'SqDH.CollisionLedger.target_class_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SqDH.CollisionLedger.global_class_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SqDH.CollisionLedger.independent_slot_collision_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SqDH.CollisionLedger.target_factorial_expectation' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SqDH.CollisionLedger.independent_slot_factorial_expectation_le' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n"
+  },
+  "SqDHSeedComposition": {
+    "key": "f3545b1fd5e8ae24d3759bfe7ef1b67ee36a87d0ffc9b69971d74285d2a85585",
+    "source_sha256": "c9051bea04935cc2a906b7075628cdb14f533bcb2703721e4f3e30b4e402665c",
+    "lean": "Lean (version 4.37.0-rc1, arm64-apple-darwin24.6.0, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)",
+    "mathlib_revision": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
+    "dependencies": [
+      "SqDHAsymmetricSeedBounds",
+      "SqDHCollisionLedger"
+    ],
+    "exit": 0,
+    "output": "/Users/tux/math/sqdh-list-research/lean/SqDHSeedComposition.lean:73:20: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n/Users/tux/math/sqdh-list-research/lean/SqDHSeedComposition.lean:73:20: warning: Unused tactic linter: `<;>` can be replaced with `;`.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\n'SqDH.SeedComposition.good_seed_of_slot_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "SqDHSeedInterfaces": {
+    "key": "7b35857fbdb6d489067fc4067107b3c14d77c88a85310dca52df0981b1fdb30a",
+    "source_sha256": "adbf28046d55d0bc994d1dbdb1b24bff00fe0e868759a5c49ac80c1e208a42e4",
+    "lean": "Lean (version 4.37.0-rc1, arm64-apple-darwin24.6.0, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)",
+    "mathlib_revision": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
+    "dependencies": [
+      "SqDHSeedComposition"
+    ],
+    "exit": 0,
+    "output": "'SqDH.SeedInterfaces.slot_size_eq_ncard' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SqDH.SeedInterfaces.witness_count_eq_ncard' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+  },
+  "ECDLog.Master.SqDHSeedBridge": {
+    "key": "2ad1e74f168643746afbdd28937233ab768a20eaaa3e9447e7e218a1b4d48ad8",
+    "source_sha256": "c18943dd76de2ae41a4c90be6e609766a7c70493d9fad0c2cd4c30f3e1834e86",
+    "lean": "Lean (version 4.37.0-rc1, arm64-apple-darwin24.6.0, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)",
+    "mathlib_revision": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
+    "dependencies": [
+      "ECDLog.Master.SparseHashMoments",
+      "ECDLog.EC.SingletonReadout",
+      "SqDHSeedInterfaces"
+    ],
+    "exit": 0,
+    "output": "'ECDLog.Master.SqDHSeedBridge.good_affine_seed_count' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ECDLog.Master.SqDHSeedBridge.curve_readout_count_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
   }
 }
