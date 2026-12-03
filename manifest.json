@@ -1,6 +1,6 @@
 {
   "created_utc": "2026-12-03T10:00:36Z",
-  "updated_utc": "2026-12-03T14:03:52.918088+00:00",
+  "updated_utc": "2026-12-03T14:14:03.233898+00:00",
   "scope": "SqDH lists, sparse recovery, asymmetric cycle elimination, finite certificates, tensor/DLP and algebraic literature, BN254 and secp256k1 parameter ledgers, orbit blocks, weighted extraction and checked EC network parsimony",
   "files": [
     {
@@ -11,8 +11,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 20491,
-      "sha256": "2429c6a4e01f3be83ef00e7756ebc36848ee5975b2939a461bdf58f780f1927e",
+      "bytes": 20579,
+      "sha256": "8dacdfb7498d90b6ada477d17d97574b9551657da57848e54146553200c4fa95",
       "origin": "current investigation"
     },
     {
@@ -28,10 +28,28 @@
       "origin": "current investigation: algebraic/algorithmic literature, sparse-base balance and checked network parsimony"
     },
     {
+      "path": "commitments/README.md",
+      "bytes": 444,
+      "sha256": "9eab6e73d0ce9703a0041e011859df4f18c42dca2442004f33db14f57e2b8914",
+      "origin": "user-supplied Pedersen commitment opening"
+    },
+    {
+      "path": "commitments/message.txt",
+      "bytes": 245,
+      "sha256": "48b71aebe04e6978073016490c05ab31dea48fe92c46d29684b32017a2b2bd07",
+      "origin": "user-supplied Pedersen commitment opening"
+    },
+    {
       "path": "hydrate_upstream.py",
       "bytes": 3019,
       "sha256": "45b8a0ad04f913b87710118777ca966a9ded40f9a3fdd3d1dadd04bab9dd4a81",
       "origin": "current investigation: asymmetric factor bases, graph-cycle recovery, exact curve parameters and reproducible private checkout"
+    },
+    {
+      "path": "lean-toolchain",
+      "bytes": 29,
+      "sha256": "f11739c25d1640e2b3fda8a98af6d64e97d7b2b1c99840535587a9079b3afee7",
+      "origin": "current investigation"
     },
     {
       "path": "lean/SemaevCoefficientBulkSchur.lean",
@@ -242,12 +260,6 @@
       "bytes": 6206,
       "sha256": "6f9ab6d33dcfbf0cfc7f45bff6a6f421bfe35a8f1d1621e5b9e16100362318e4",
       "origin": "current investigation: literature and constructive recovery"
-    },
-    {
-      "path": "lean-toolchain",
-      "bytes": 29,
-      "sha256": "f11739c25d1640e2b3fda8a98af6d64e97d7b2b1c99840535587a9079b3afee7",
-      "origin": "current investigation"
     },
     {
       "path": "notes/algebraic-complexity-literature-review.md",
@@ -514,6 +526,12 @@
       "origin": "pinned upstream source: bochum-crypto/subexponential-ecdl@de03d4b7e49c94086d2132d87af71a3fbb7b528d"
     },
     {
+      "path": "upstream/bochum-port.patch",
+      "bytes": 19423,
+      "sha256": "e53dad726dbb473cffde68ed2082f7949b44fbe691192887d6a07c810c29157b",
+      "origin": "current investigation: asymmetric factor bases, graph-cycle recovery, exact curve parameters and reproducible private checkout"
+    },
+    {
       "path": "upstream/bochum-port/ECDLog/BTN/Basic.lean",
       "bytes": 6682,
       "sha256": "36833af7b456af59ee5bc62700c7e2ac82a3a78a7de8e1e27a698c1013abf73b",
@@ -662,12 +680,6 @@
       "bytes": 2167,
       "sha256": "6aa2836cd32ca937e28c2098a4be7ce81ad2aa290ef27cff3edb1a3822282b10",
       "origin": "local checked extension of pinned Bochum source slice; see upstream/README.md"
-    },
-    {
-      "path": "upstream/bochum-port.patch",
-      "bytes": 19423,
-      "sha256": "e53dad726dbb473cffde68ed2082f7949b44fbe691192887d6a07c810c29157b",
-      "origin": "current investigation: asymmetric factor bases, graph-cycle recovery, exact curve parameters and reproducible private checkout"
     },
     {
       "path": "validation/algebraic-review-sources.json",

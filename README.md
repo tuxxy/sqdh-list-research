@@ -58,6 +58,7 @@ decomposition exponent.
 
 ## Contents
 
+- **commitments/** contains the supplied Pedersen commitment link, message and opening.
 - **notes/asymmetric-cycle-recovery.md** contains the graph elimination proof, independent residual labels, and the fully charged fixed-arity cost balance.
 - **lean/SqDHCycleLabelTransfer.lean** proves the exact residual label fiber counts and verifies the linear equations after a cycle combination.
 - **lean/SqDHAsymmetricCost.lean** verifies the minimum real exponent in the stated collection, graph and sparse-solve cost model.
