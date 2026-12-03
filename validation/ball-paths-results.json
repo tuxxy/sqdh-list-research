@@ -1,0 +1,9 @@
+{
+  "source": "lean/SqDHBallPaths.lean",
+  "source_sha256": "b58dc38a24eae0c6c5342abadac4fd07b41b208b7f5444bfe273838c902f2054",
+  "lean": "Lean (version 4.37.0-rc1, arm64-apple-darwin24.6.0, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)",
+  "mathlib_revision": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
+  "exit": 0,
+  "output": "'SqDH.BallPaths.walk_from_root' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SqDH.BallPaths.walk_between_of_mem_ball' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "scope": "Edge-indexed root and endpoint walks from a residual ball."
+}

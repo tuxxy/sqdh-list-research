@@ -1,0 +1,9 @@
+{
+  "source": "lean/SqDHCollisionClasses.lean",
+  "source_sha256": "4b640d02b6ee12c3e11be266e62ad5f2456ba946c6852c584dde29c65c18ad0a",
+  "lean": "Lean (version 4.37.0-rc1, arm64-apple-darwin24.6.0, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)",
+  "mathlib_revision": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
+  "exit": 0,
+  "output": "'SqDH.CollisionClasses.collisionClassEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SqDH.CollisionClasses.surviving_pairs_card' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "scope": "Partition and count equal-sum witness pairs by exact difference set."
+}
