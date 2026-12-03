@@ -1,0 +1,20 @@
+{
+  "source": "lean/SqDHEdgeOccupancy.lean",
+  "source_sha256": "2980a7e40e356ebef17bd7ca85f017c4266cce4049ea15c50157e1d45d0560bd",
+  "checked_at_utc": "2026-12-03T14:31:36.293093+00:00",
+  "lean_version": "Lean (version 4.37.0-rc1, arm64-apple-darwin24.6.0, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)",
+  "cached_mathlib_revision": "31ce06eaadf4a200c0e1407c5f10953cf606b8f8",
+  "command": [
+    "/Users/tux/.elan/toolchains/leanprover--lean4---v4.37.0-rc1/bin/lean",
+    "-M8192",
+    "-DautoImplicit=false",
+    "-DrelaxedAutoImplicit=false",
+    "--stdin"
+  ],
+  "exit_code": 0,
+  "stdout": "'SqDH.EdgeOccupancy.pair_unoccupied_le' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SqDH.EdgeOccupancy.pair_occupied_le' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SqDH.EdgeOccupancy.expected_occupancy_le_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SqDH.EdgeOccupancy.indicator_variance_le' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SqDH.EdgeOccupancy.indicator_variance_le_mean' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SqDH.EdgeOccupancy.occupancy_variance_le_mean' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "stderr": "",
+  "warning_free": true,
+  "standard_axioms_only": true,
+  "scope": "Scalar pair occupancy bounds, Jensen uniform upper bound, finite covariance aggregation, and occupancy variance bound conditional on explicit categorical first/joint moment formulas. No curve, runtime, or probability-space independence theorem."
+}

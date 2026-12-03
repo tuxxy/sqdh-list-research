@@ -1,0 +1,6 @@
+{
+  "file": "SqDHAcceptanceConstraint.lean",
+  "sha256": "7b1686741368dac304ac7dcb68cbfb57c6f046593ad3e4afd9fd3264d2dba312",
+  "exit": 0,
+  "output": "'SqDH.AcceptanceConstraint.accepted_card_le_witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SqDH.AcceptanceConstraint.three_slot_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SqDH.AcceptanceConstraint.arity_three_power_constraint' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

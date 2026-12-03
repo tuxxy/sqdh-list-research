@@ -1,0 +1,6 @@
+{
+  "file": "SqDHPilotSampling.lean",
+  "sha256": "4d3b8b30e5cd62be42070ef66f73a55e6728fb7fe15bc122ea89f1f3058d9011",
+  "exit": 0,
+  "output": "'SqDH.PilotSampling.pilot_geometric_weight' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SqDH.PilotSampling.pilot_weights_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SqDH.PilotSampling.continuation_expectation_exact' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SqDH.PilotSampling.batch_attempts_le' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SqDH.PilotSampling.retained_bad_le' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

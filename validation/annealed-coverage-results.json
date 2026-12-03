@@ -1,0 +1,6 @@
+{
+  "file": "SqDHAnnealedCoverage.lean",
+  "sha256": "37e3e6dc5f77c5fc0308678f1760a728495221a96c6c8bfbad9af0c25622fec0",
+  "exit": 0,
+  "output": "'SqDH.AnnealedCoverage.singleton_pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SqDH.AnnealedCoverage.bounded_two_pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SqDH.AnnealedCoverage.singleton_annealed_acceptance' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SqDH.AnnealedCoverage.bounded_two_annealed_acceptance' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SqDH.AnnealedCoverage.normalized_call_coefficient_optimum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'SqDH.AnnealedCoverage.selected_call_fifth_power_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}
